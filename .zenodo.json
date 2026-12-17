@@ -1,0 +1,23 @@
+{
+  "title": "Alkauskas Problem 2: Structure of Fermat-Property Quotient Groups (Lean 4)",
+  "description": "In Section 1, Problem 2 of Algebraic functions with Fermat property, eigenvalues of transfer operator and Riemann zeros, and other open problems (arXiv:1609.09842, Sept. 2016; catalog ID FORM-20739), Giedrius Alkauskas defines:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1609.09842",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
