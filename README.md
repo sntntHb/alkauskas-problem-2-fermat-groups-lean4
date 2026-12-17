@@ -1,5 +1,7 @@
 # Alkauskas Problem 2: Structure of Fermat-Property Quotient Groups (Lean 4)
 
+[![Verify Lean 4](https://github.com/sntntHb/alkauskas-problem-2-fermat-groups-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/alkauskas-problem-2-fermat-groups-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311513.svg)](https://doi.org/10.5281/zenodo.25311513)
+
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](FermatPropertyGroups.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
